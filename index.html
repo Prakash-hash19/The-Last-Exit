@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Last Exit: Project Zero</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<section id="menu" class="scr on"><h1 class="logo" data-t="THE LAST EXIT">THE LAST EXIT</h1><p class="sub">PROJECT ZERO</p>
+<nav><button id="bNew">Start New Game</button><button id="bCont">Continue Game</button><button id="bSet">Settings</button><button id="bCred">Credits</button></nav></section>
+<section id="intro" class="scr"><div id="introTxt"></div><div id="introEcho" class="tm"></div><nav class="row"><button id="bEnter" hidden>[ ENTER THE FACILITY ]</button><button id="bSkip" class="ghost">Skip</button></nav></section>
+<section id="game" class="scr">
+<header class="hud glass"><div><b id="lvName"></b><div id="dots"></div></div><span id="clock"></span><button class="b" id="bHint"></button><button class="b" id="bPause">Pause</button></header>
+<main><div id="scene"></div><aside><details open class="glass"><summary>Inventory</summary><div id="inv"></div></details><details open class="glass"><summary>Journal</summary><ol id="jr"></ol></details></aside></main>
+<div id="echo"></div></section>
+<section id="end" class="scr"></section>
+<div id="modal" hidden><div class="box glass" id="mbox"></div></div><div id="toast"></div><div id="whisper"></div>
+<script src="script.js"></script></body></html>
